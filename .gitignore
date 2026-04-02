@@ -1,0 +1,17 @@
+.codex_tmp/
+.venv/
+.venv_linux/
+.venv_tf/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Local project runtime/data artifacts
+projet/.venv_project/
+projet/data/
+projet/outputs/
+
+# Course archives and large local bundles not needed in Git
+*.zip
